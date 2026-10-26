@@ -75,6 +75,10 @@ ZeroBleed keeps the raw data in **Zetaris** and never puts it in a prompt. A bro
 
 ---
 
+## Team contribution
+
+ZeroBleed was developed by a three-person team. Raj Jha contributed to the need-to-know context-broker workflow: keeping each reasoning step to a bounded set of relevant facts, allowing missing data to be requested only through approved catalog fields, and tracing decisions to supporting SQL evidence. The repository documents the shared implementation and evaluation. Its visible Git history reflects the publishing account and is not a complete per-person record of the team's work.
+
 ## 1. Results (measured)
 
 ZeroBleed was tested on **two domains with the same broker**: supplier penalty audits and production incident triage (CloudTrail, VPC flow and Kubernetes logs). Every case ran through ZeroBleed and through a conventional shared-history pipeline, with the same models and the same Zetaris data. Token counts are the usage Nightshift reported for every call.
