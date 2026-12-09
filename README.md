@@ -21,6 +21,9 @@
 
 </div>
 
+
+> **Source and credit.** This is a standalone copy of the team repository [CopyNinja07-07/zerobleed](https://github.com/CopyNinja07-07/zerobleed) by Suryansh Pratap Singh, Nikhil Kumar and Raj Jha (Open Agent Hackathon 2026), kept here with its full commit history. Licensed under Apache-2.0; see [Team contribution](#team-contribution) for who did what.
+
 <p align="center"><img src="docs/screenshots/dashboard-ALR-2004.png" alt="ZeroBleed dashboard triaging alert ALR-2004: live pipeline, steps, ACTIVE_ADVERSARY decision, scratchpad and evidence trail" width="100%"></p>
 
 ```text
